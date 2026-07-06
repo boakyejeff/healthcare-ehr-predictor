@@ -1,0 +1,5 @@
+Model,Brier Score,Reliability,Resolution,Uncertainty,Net Resolution
+Logistic Regression,0.2388,0.001,0.0059,0.2445,0.005
+Random Forest,0.2397,0.0011,0.0047,0.2445,0.0037
+XGBoost,0.254,0.0122,0.0018,0.2445,-0.0104
+Neural Network,0.2432,0.005,0.0064,0.2445,0.0013
